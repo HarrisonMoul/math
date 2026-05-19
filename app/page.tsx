@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { MathJax } from "better-react-mathjax";
 
 export default function Home() {
   return (
@@ -16,6 +17,9 @@ export default function Home() {
           <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
             To get started, edit the page.tsx file.
           </h1>
+          <h2>
+            <MathJax>{"For any $n, r \\geq 3$, we have \\[ \\operatorname{ex}(n, K_r)=|E(T(n, r-1))|=\\left(1-\\frac{1}{r-1}+o(1)\\right)\\binom{n}{2}\\]"}</MathJax>
+          </h2>
           <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
             Looking for a starting point or more instructions? Head over to{" "}
             <a
